@@ -1,0 +1,1 @@
+#使用qtcreater，使用debug模式编译

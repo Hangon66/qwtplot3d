@@ -1,0 +1,7 @@
+Makefile
+Makefile.*
+qwtplot3d.pro.user
+*.o
+build-examples-Desktop_Qt_5_14_2_MinGW_64_bit-Debug/.qmake.stash
+**.Debug
+**.Release
